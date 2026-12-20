@@ -3,15 +3,19 @@
 <p align="center">
   <b>Aviad Dahan</b><sup>1</sup>, <b>Rajaei Khatib</b><sup>1</sup>, <b>Yonatan Bitton</b><sup>2</sup>,
   <b>Idan Szpektor</b><sup>2</sup>, <b>Lior Wolf</b><sup>1</sup>, <b>Raja Giryes</b><sup>1</sup><br>
-  <sup>1</sup>Tel Aviv University &nbsp; <sup>2</sup>Google
+  <sup>1</sup>Tel Aviv University &nbsp; <sup>2</sup>Google<br>
+  <b>ICLR 2027</b>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/ICLR-2027-4b44ce.svg" alt="ICLR 2027">
   <a href="https://arxiv.org/abs/2610.11361"><img src="https://img.shields.io/badge/arXiv-2610.11361-b31b1b.svg" alt="arXiv"></a>
   <a href="https://sepgen.github.io/"><img src="https://img.shields.io/badge/Project-Page-blue.svg" alt="Project Page"></a>
   <a href="https://huggingface.co/collections/AviadDahan/sepgen-6ac3e516dd6528007ad32352"><img src="https://img.shields.io/badge/%F0%9F%A4%97-Models-yellow.svg" alt="Models"></a>
   <a href="https://huggingface.co/datasets/AviadDahan/SepGen-Dataset"><img src="https://img.shields.io/badge/%F0%9F%A4%97-Dataset-orange.svg" alt="Dataset"></a>
 </p>
+
+**SepGen is accepted to ICLR 2027.**
 
 Video generators such as LTX-2 make a video together with one soundtrack, with every sound mixed
 into it. **SepGen** also gives you each sound on its own audio track (a *stem*), and it works in
