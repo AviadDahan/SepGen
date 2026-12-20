@@ -16,7 +16,7 @@ the video, audio-mix and both stems of every segment without CelebV-HQ footage. 
 agreement does not allow redistribution, so the media of the 2,058 segments with CelebV-HQ footage
 is not included. Download CelebV-HQ from its
 [official repository](https://github.com/CelebV-HQ/CelebV-HQ). The dataset card lists the clips these
-segments use and the download steps. The precomputed latents and text features will be released soon.
+segments use and the download steps.
 
 Latents are produced by the LTX-2.5 encoders, and text features by the LTX-2.5 text encoder
 (Gemma-4) before the embeddings connector. The upstream `ltx_trainer` preprocessing scripts

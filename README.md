@@ -157,8 +157,7 @@ python train.py configs/train_gen3k.yaml --data-root /path/to/precomputed_train 
   agreement does not allow redistribution. Download CelebV-HQ from its
   [official repository](https://github.com/CelebV-HQ/CelebV-HQ). The dataset card lists the clips
   these segments use and the download steps.
-- The precomputed latents and text features will be released soon. [docs/DATA.md](docs/DATA.md)
-  describes their format.
+- [docs/DATA.md](docs/DATA.md) describes the data format that `train.py` reads.
 
 <details>
 <summary>Training details</summary>
@@ -188,7 +187,6 @@ and it downloads on first use; a path to a local file also works.
 - [x] Moving-camera demo (`demo/`)
 - [x] Training manifests ([SepGen-Dataset](https://huggingface.co/datasets/AviadDahan/SepGen-Dataset))
 - [x] Training media, except CelebV-HQ footage (download CelebV-HQ from its [official repository](https://github.com/CelebV-HQ/CelebV-HQ))
-- [ ] Precomputed training latents and text features
 - [ ] Evaluation benchmarks and scoring scripts
 
 <details>
