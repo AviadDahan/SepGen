@@ -11,8 +11,12 @@ encoded at 768×512. They come from four families:
 
 Each audio-mix is the sum of its two sources. Its manifests (captions in every register, source boxes,
 and where each source comes from) are at
-[AviadDahan/SepGen-Dataset](https://huggingface.co/datasets/AviadDahan/SepGen-Dataset); the precomputed
-latents and text features will be released soon.
+[AviadDahan/SepGen-Dataset](https://huggingface.co/datasets/AviadDahan/SepGen-Dataset), together with
+the video, audio-mix and both stems of every segment without CelebV-HQ footage. The CelebV-HQ
+agreement does not allow redistribution, so the media of the 2,058 segments with CelebV-HQ footage
+is not included. Download CelebV-HQ from its
+[official repository](https://github.com/CelebV-HQ/CelebV-HQ). The dataset card lists the clips these
+segments use and the download steps. The precomputed latents and text features will be released soon.
 
 Latents are produced by the LTX-2.5 encoders, and text features by the LTX-2.5 text encoder
 (Gemma-4) before the embeddings connector. The upstream `ltx_trainer` preprocessing scripts

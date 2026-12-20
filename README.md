@@ -145,10 +145,16 @@ python train.py configs/train_gen3k.yaml --data-root /path/to/precomputed_train 
 
 - `sep-12k` trains for about 42 hours and `gen-3k` for about 11 more, on one RTX A6000.
 - The base model stays frozen; only a LoRA on its audio stream is trained.
-- The training manifests (captions, source boxes and where each clip comes from) are on
-  [Hugging Face](https://huggingface.co/datasets/AviadDahan/SepGen-Dataset). The precomputed
-  latents and text features will be released soon; [docs/DATA.md](docs/DATA.md) describes their
-  format.
+- The training data is on [Hugging Face](https://huggingface.co/datasets/AviadDahan/SepGen-Dataset):
+  manifests for all 4,843 segments (captions, source boxes and where each clip comes from), and the
+  video, audio-mix and both stems of the 2,785 segments without CelebV-HQ footage (URMP,
+  VGGSound / MUSIC-21 and generated clips).
+- The media of the 2,058 segments with CelebV-HQ footage is not included, because the CelebV-HQ
+  agreement does not allow redistribution. Download CelebV-HQ from its
+  [official repository](https://github.com/CelebV-HQ/CelebV-HQ). The dataset card lists the clips
+  these segments use and the download steps.
+- The precomputed latents and text features will be released soon. [docs/DATA.md](docs/DATA.md)
+  describes their format.
 
 <details>
 <summary>Training details</summary>
@@ -177,6 +183,7 @@ and it downloads on first use; a path to a local file also works.
 - [x] Checkpoints on Hugging Face
 - [x] Moving-camera demo (`demo/`)
 - [x] Training manifests ([SepGen-Dataset](https://huggingface.co/datasets/AviadDahan/SepGen-Dataset))
+- [x] Training media, except CelebV-HQ footage (download CelebV-HQ from its [official repository](https://github.com/CelebV-HQ/CelebV-HQ))
 - [ ] Precomputed training latents and text features
 - [ ] Evaluation benchmarks and scoring scripts
 
