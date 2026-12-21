@@ -155,9 +155,10 @@ python train.py configs/train_gen3k.yaml --data-root /path/to/precomputed_train 
   VGGSound / MUSIC-21 and generated clips).
 - The media of the 2,058 segments with CelebV-HQ footage is not included, because the CelebV-HQ
   agreement does not allow redistribution. Download CelebV-HQ from its
-  [official repository](https://github.com/CelebV-HQ/CelebV-HQ). The dataset card lists the clips
-  these segments use and the download steps.
-- [docs/DATA.md](docs/DATA.md) describes the data format that `train.py` reads.
+  [official repository](https://github.com/CelebV-HQ/CelebV-HQ), and
+  `scripts/build_celebvhq_segments.py` rebuilds these segments from your download.
+- [docs/DATA.md](docs/DATA.md#preparing-the-training-data) gives the steps from the public data to
+  the training root (download, CelebV-HQ build, encoding) and the format `train.py` reads.
 
 <details>
 <summary>Training details</summary>

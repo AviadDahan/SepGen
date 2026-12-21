@@ -7,3 +7,4 @@ __pycache__/
 LTX-2.3/
 envs/
 demo/demo_env.sh
+data/
